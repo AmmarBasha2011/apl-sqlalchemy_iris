@@ -1,3 +1,5 @@
+Last updated: 2026-12-15
+
 # مكتبة sqlalchemy_iris للغة APL
 
 مكتبة sqlalchemy_iris للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlalchemy_iris`.
